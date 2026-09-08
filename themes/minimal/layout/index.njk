@@ -57,37 +57,35 @@
   {% endfor %}
 
   <!-- Pagination -->
-  {% if page.total > 1 %}
-  <nav class="pagination">
+  <nav class="pagination" aria-label="Home pagination">
     {% if page.prev %}
-    <a href="{{ url_for(page.prev_link) }}" class="pagination-item">
+    <a href="{{ url_for(page.prev_link) }}" class="pagination-item" rel="prev">
       ← Previous
     </a>
     {% else %}
-    <span class="pagination-item disabled">← Previous</span>
+    <span class="pagination-item disabled" aria-disabled="true">← Previous</span>
     {% endif %}
 
     {% for i in range(1, page.total + 1) %}
-      {% if i === page.current %}
-      <span class="pagination-item active">{{ i }}</span>
-      {% elif i === 1 or i === page.total or (i >= page.current - 1 and i <= page.current + 1) %}
-      <a href="{% if i === 1 %}{{ url_for('/') }}{% else %}{{ url_for('/page/' + i + '/') }}{% endif %}" class="pagination-item">
+      {% if i == page.current %}
+      <span class="pagination-item active" aria-current="page">{{ i }}</span>
+      {% elif i == 1 or i == page.total or (i >= page.current - 1 and i <= page.current + 1) %}
+      <a href="{% if i == 1 %}{{ url_for(config.index_generator.path) }}{% else %}{{ url_for(config.index_generator.path + '/' + config.pagination_dir + '/' + i + '/') }}{% endif %}" class="pagination-item" aria-label="Page {{ i }}">
         {{ i }}
       </a>
-      {% elif i === page.current - 2 or i === page.current + 2 %}
+      {% elif i == page.current - 2 or i == page.current + 2 %}
       <span class="pagination-item">...</span>
       {% endif %}
     {% endfor %}
 
     {% if page.next %}
-    <a href="{{ url_for(page.next_link) }}" class="pagination-item">
+    <a href="{{ url_for(page.next_link) }}" class="pagination-item" rel="next">
       Next →
     </a>
     {% else %}
-    <span class="pagination-item disabled">Next →</span>
+    <span class="pagination-item disabled" aria-disabled="true">Next →</span>
     {% endif %}
   </nav>
-  {% endif %}
 {% else %}
 <div class="empty-state">
   <div class="empty-state-icon">📝</div>
