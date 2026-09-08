@@ -60,8 +60,8 @@ description: about DataBase system design
 >    - 主鍵：人為指定的用於唯一標識一个turple的屬性集合
 >    - 外鍵：引用另一個表的主鍵，維護參照完整性
 > 4. 關係代數運算
->    - 選擇$\sigma$（選行）
->    - 投影$\pi$（選列）
+>    - 選擇$$\sigma$$（選行）
+>    - 投影$$\pi$$（選列）
 >    - 並（兩表同構，兩表合并）
 >    - 差（兩表同構，留不同）
 >    - 笛卡爾積（所有可能的元組組合 n＋m列，n*m行）
@@ -249,29 +249,29 @@ description: about DataBase system design
 >
 > 
 >
-> 1. $F^＋$
+> 1. $$F^＋$$
 >    - 在F的基礎上應用各種推導性質推出的
 >
-> 1. $\alpha{}^+$
->    - 在$\alpha{}$上應用F所推出
+> 1. $$\alpha{}^+$$
+>    - 在$$\alpha{}$$上應用F所推出
 >
-> 1. $F_c$
+> 1. $$F_c$$
 >    - 先將所有依賴進行右側單一化，即X->AB變為X->A, X->B
 >    - 再去**左無關**屬性
->      - 左無關：若依賴$\alpha{}->\beta{}$，則求$(\alpha{}-A)^+$中是否含$\beta$即可，含即無關
->      - 右無關：若依賴$\alpha{}->\beta{}$，則令$F'=F的該依賴替換為去掉無關屬性的依賴$，例：F={A->BCD}, 我想算B是無關的，則F'={A->CD}，并使用F'來推導$\alpha{}^+$，若存在A則說明B是無關的
+>      - 左無關：若依賴$$\alpha{}->\beta{}$$，則求$$(\alpha{}-A)^+$$中是否含$$\beta$$即可，含即無關
+>      - 右無關：若依賴$$\alpha{}->\beta{}$$，則令$$F'=F的該依賴替換為去掉無關屬性的依賴$$，例：F={A->BCD}, 我想算B是無關的，則F'={A->CD}，并使用F'來推導$$\alpha{}^+$$，若存在A則說明B是無關的
 >    - 對於每个依賴X->Y，在F集合去掉該依賴，并計算X的正閉包，則包含Y則該依賴去掉（Fc中不包含該條）
 >    - 去除冗餘依賴後將X->Y, X->Z合并為X->YZ得到最後的Fc
 >    
 > 1. candidate key
 >    - 只出現在左的為L，只出右的為R，兩都出為LR，都沒出為N
->    - 先計算$(L并N)^+$，若包含該關係的所有屬性，則L并N就是唯一的候選鍵
+>    - 先計算$$(L并N)^+$$，若包含該關係的所有屬性，則L并N就是唯一的候選鍵
 >    - 否則將L并N與LR集合的每一个元素都結合并求正閉包，求出的包含所有的屬性那就是一个候選鍵，候選鍵可有多个
 >
 > 1. 3NF
->    - 求$F_c$
+>    - 求$$F_c$$
 >    - 求候選鍵
->    - 將$F_c$中的每个依賴都弄成一个新表，即X->Y, {X, Y}（鍵為X）
+>    - 將$$F_c$$中的每个依賴都弄成一个新表，即X->Y, {X, Y}（鍵為X）
 >    - 所有的表合成一个總表，D={R1, R2,...}若原候選鍵不在里面時，將其加入即為結果。（多候選鍵選其一即可）
 >
 > 1. BCNF
@@ -379,18 +379,18 @@ description: about DataBase system design
 >
 > ##### 線性查找
 >
-> *$b_r$代表關係R所占的block數*
+> *$$b_r$$代表關係R所占的block數*
 >
 > - Linear search：
 >   - 按主鍵元素來找：在文件中順序遍歷。因主鍵唯一，所以找到一條就停
->     - $cost=\frac{b_r}{2}*t_T+t_s$
+>     - $$cost=\frac{b_r}{2}*t_T+t_s$$
 >   - 按非主鍵元素來找：要遍歷完所有block才算找全
->     - $cost=b_r*t_T+t_s$
+>     - $$cost=b_r*t_T+t_s$$
 >
 > - Binary Search：
 >   - 查找的文件的屬性必須是有序的，且是連續存放的
 >
->   - $ Cost = \lceil \log_2(b_r) \rceil \times (t_T + t_S)$
+>   - $$ Cost = \lceil \log_2(b_r) \rceil \times (t_T + t_S)$$
 >
 > 
 >
@@ -399,17 +399,17 @@ description: about DataBase system design
 > *索引文件中先找索引块，再在块中找數據，所以找索引块也會有IO*
 >
 > - **(Primary Index, Candidate Key, Equality)**：葉子節點直接連數據
->   - $cost=(h_i+1)(t_T+t_s)$	查$h_i$次索引，加一次數據讀取
+>   - $$cost=(h_i+1)(t_T+t_s)$$	查$$h_i$$次索引，加一次數據讀取
 > - **（Primary Index, Non-key, Equality)**：目標不唯一
 >   - $$ Cost = h_i \times (t_T + t_S) + t_S + t_T \times b $$
 > - **(Secondary Index, Candidate Key) **
 >   - $$ Cost = (h_i + 1) \times (t_T + t_S) $$
 > - **(Secondary Index, Non-Candidate Key) **
->   - 假設有 $n$ 條記錄滿足條件
+>   - 假設有 $$n$$ 條記錄滿足條件
 >
 >   - $$ Cost = (h_i + n) \times (t_T + t_S) $$
 >
->     - 遍歷索引 $h_i$ 次後，對於這 $n$ 條記錄，每一條都可能在不同的磁盤位置，所以每一條都需要一次 $t_S$ 和 $t_T$。
+>     - 遍歷索引 $$h_i$$ 次後，對於這 $$n$$ 條記錄，每一條都可能在不同的磁盤位置，所以每一條都需要一次 $$t_S$$ 和 $$t_T$$。
 
 ---
 

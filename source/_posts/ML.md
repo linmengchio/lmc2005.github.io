@@ -22,8 +22,8 @@ description: including the basic concept of ML, DL, RL.
 
 ###### 1.1.2   Loss函數
 
-1. MSE ： $Loss = \frac{1}{N}\sum_{i=1}^{N}(y_i-\hat{y_i})^2$
-2. Cross-Entropy ： $Loss = -\frac{1}{N}\sum_{i=1}^{N}[y_i\log(\hat{y}_i) + (1-y_i)\log(1-\hat{y}_i)]$
+1. MSE ： $$Loss = \frac{1}{N}\sum_{i=1}^{N}(y_i-\hat{y_i})^2$$
+2. Cross-Entropy ： $$Loss = -\frac{1}{N}\sum_{i=1}^{N}[y_i\log(\hat{y}_i) + (1-y_i)\log(1-\hat{y}_i)]$$
 
 
 
@@ -61,7 +61,7 @@ description: including the basic concept of ML, DL, RL.
 
 通過**信息增益**來選擇特征去划分樣本
 
-*$g(D, A) = H(D) - H(D|A)$*
+*$$g(D, A) = H(D) - H(D|A)$$*
 
 
 
@@ -96,10 +96,10 @@ description: including the basic concept of ML, DL, RL.
 
 *TP、FP、TN、FN：T/F代表模型預測的是正確還是錯誤，P/N代表模型預測的結果是什麼*
 
-1. accuracy：$\frac{TP+TN}{TP+TN+FP+FN}$
-2. precision：$\frac{TP}{TP+FP}$     （預測為正中多少真的是正）
-3. recall：$\frac{TP}{TP+FN}$     （實際正例中有多少被預測為正）
-4. F1-score：$2\times \frac{Precision\times Recall}{Precision+Recall}$
+1. accuracy：$$\frac{TP+TN}{TP+TN+FP+FN}$$
+2. precision：$$\frac{TP}{TP+FP}$$     （預測為正中多少真的是正）
+3. recall：$$\frac{TP}{TP+FN}$$     （實際正例中有多少被預測為正）
+4. F1-score：$$2\times \frac{Precision\times Recall}{Precision+Recall}$$
 
 
 
@@ -153,20 +153,20 @@ $$
 
 ###### 6.4   Naive Bayes model
 
-​	基于**贝叶斯定理**与**特征条件独立假设**的分类方法，核心思想是**計算給定輸入樣本 $X$ 下，屬於各個類別 $y$ 的後驗概率 $P(y|X)$，並取概率最大的類別作為預測結果**
+​	基于**贝叶斯定理**与**特征条件独立假设**的分类方法，核心思想是**計算給定輸入樣本 $$X$$ 下，屬於各個類別 $$y$$ 的後驗概率 $$P(y|X)$$，並取概率最大的類別作為預測結果**
 
-​	設輸入樣本 $X = \{x_1, x_2, ..., x_n\}$ 為 $n$ 維特徵向量，類別集合為 $Y = \{c_1, c_2, ..., c_k\}$。
+​	設輸入樣本 $$X = \{x_1, x_2, ..., x_n\}$$ 為 $$n$$ 維特徵向量，類別集合為 $$Y = \{c_1, c_2, ..., c_k\}$$。
 
 根據貝葉斯定理，後驗概率為：
 $$
 P(c_k | X) = \frac{P(X | c_k) P(c_k)}{P(X)}
 $$
 
-*   $P(c_k)$：**先驗概率**， $c_k$ 在數據集中出現的概率。
-*   $P(X | c_k)$：**似然概率**，即在類別 $c_k$ 下，出現特徵組合 $X$ 的概率。
-*   $P(X)$：**證據**，對於所有類別來說都是常數，比較大小時可忽略。
+*   $$P(c_k)$$：**先驗概率**， $$c_k$$ 在數據集中出現的概率。
+*   $$P(X | c_k)$$：**似然概率**，即在類別 $$c_k$$ 下，出現特徵組合 $$X$$ 的概率。
+*   $$P(X)$$：**證據**，對於所有類別來說都是常數，比較大小時可忽略。
 
-由於直接計算聯合概率 $P(x_1, x_2, ..., x_n | c_k)$ 非常困難（參數爆炸），我們引入獨立假設：
+由於直接計算聯合概率 $$P(x_1, x_2, ..., x_n | c_k)$$ 非常困難（參數爆炸），我們引入獨立假設：
 $$
 P(X | c_k) = P(x_1, x_2, ..., x_n | c_k) = \prod_{i=1}^{n} P(x_i | c_k)
 $$
@@ -178,19 +178,19 @@ $$
 
 
 
-​	訓練模型的本質就是利用訓練集統計上面的 $P(c_k)$ 和 $P(x_i | c_k)$。
+​	訓練模型的本質就是利用訓練集統計上面的 $$P(c_k)$$ 和 $$P(x_i | c_k)$$。
 
-1. 先驗概率 $P(c_k)$
+1. 先驗概率 $$P(c_k)$$
    1. $$P(c_k) = \frac{\text{類別 } c_k \text{ 的樣本數}}{\text{總樣本數}}$$
-2. 條件概率 (似然) $P(x_i | c_k)$
+2. 條件概率 (似然) $$P(x_i | c_k)$$
    1. 根據特徵類型不同，計算方式不同：
       1. **離散特徵 (多項式模型)**：
          $$P(x_i = a | c_k) = \frac{\text{類別 } c_k \text{ 中特徵 } i \text{ 取值為 } a \text{ 的樣本數}}{\text{類別 } c_k \text{ 的總樣本數}}$$
          1. **拉普拉斯平滑 (Laplace Smoothing)**：防止頻率為 0 導致整體概率為 0。
             $$P(x_i = a | c_k) = \frac{N_{a,k} + \lambda}{N_k + \lambda \times S_i}$$
-            ($\lambda=1$, $S_i$ 為特徵 $i$ 可能取值的數量)
+            ($$\lambda=1$$, $$S_i$$ 為特徵 $$i$$ 可能取值的數量)
       2. **連續特徵 (高斯模型)**：
-         假設特徵服從高斯分佈，計算該類別下特徵的均值 $\mu_{k,i}$ 和方差 $\sigma^2_{k,i}$：
+         假設特徵服從高斯分佈，計算該類別下特徵的均值 $$\mu_{k,i}$$ 和方差 $$\sigma^2_{k,i}$$：
          $$P(x_i | c_k) = \frac{1}{\sqrt{2\pi\sigma^2_{k,i}}} \exp\left(-\frac{(x_i - \mu_{k,i})^2}{2\sigma^2_{k,i}}\right)$$
 
 ###### 6.5   Logistic regression
@@ -256,14 +256,14 @@ $$
 
 該網絡是一个8層結構，包括C1, S2, C3, S4, C5, F6, F7, F8， 每个Layer的參數設定如下：
 
-1. C1 ： Kernel **$5 \times 5$**, Stride **1**, Filters **6**, Padding **0**
-1. S2（AvgPool）：$\text{size}=2\times2 \quad stride=2$
-1. C3 ： Kernel **$5 \times 5$**, Stride **1**, Filters **16**, Padding **0**
-1. S4：$\text{size}=2\times2 \quad stride=2$
-1. C5 ： Kernel **$5 \times 5$**, Stride **1**, Filters **120**, Padding **0**
-1. F6 ： $5\times5\times120 -> 120$
-1. F7 ： $120->84$
-1. F8 ： $84->classes$
+1. C1 ： Kernel **$$5 \times 5$$**, Stride **1**, Filters **6**, Padding **0**
+1. S2（AvgPool）：$$\text{size}=2\times2 \quad stride=2$$
+1. C3 ： Kernel **$$5 \times 5$$**, Stride **1**, Filters **16**, Padding **0**
+1. S4：$$\text{size}=2\times2 \quad stride=2$$
+1. C5 ： Kernel **$$5 \times 5$$**, Stride **1**, Filters **120**, Padding **0**
+1. F6 ： $$5\times5\times120 -> 120$$
+1. F7 ： $$120->84$$
+1. F8 ： $$84->classes$$
 
 
 
@@ -362,27 +362,27 @@ $$
 ###### 11.3   Q-Learning算法（走到下一步後基於reward以及new state後更新上一步的Q值）
 
 1.  **初始化**：Q 表全為 0
-2.  **選擇：基於當前狀態 $S$，用 **$\epsilon$-greedy** 策略選一個動作 $A$（有 $\epsilon$ 機率瞎蒙，有 $1-\epsilon$ 機率查表選最大的Q值）
-3.  **執行**：執行動作 $A$，**環境**告訴你獎勵 $R$ 和新狀態 $S'$
+2.  **選擇：基於當前狀態 $$S$$，用 **$$\epsilon$$-greedy** 策略選一個動作 $$A$$（有 $$\epsilon$$ 機率瞎蒙，有 $$1-\epsilon$$ 機率查表選最大的Q值）
+3.  **執行**：執行動作 $$A$$，**環境**告訴你獎勵 $$R$$ 和新狀態 $$S'$$
 4.  **更新**：
-    *   看一眼新狀態 $S'$，找出那裡**理論上最大的 Q 值** 是多少（$\max Q(S', a')$）
-    *   用 TD 公式算出目標值：$Target = R + \gamma \max Q(S', a')$
-    *   修正舊的 $Q(S, A)$ 向目標值靠近
-5.  **循環**：把 $S'$ 當作新的 $S$，重複步驟 2，直到 Q 表不再劇烈變化（收斂）
+    *   看一眼新狀態 $$S'$$，找出那裡**理論上最大的 Q 值** 是多少（$$\max Q(S', a')$$）
+    *   用 TD 公式算出目標值：$$Target = R + \gamma \max Q(S', a')$$
+    *   修正舊的 $$Q(S, A)$$ 向目標值靠近
+5.  **循環**：把 $$S'$$ 當作新的 $$S$$，重複步驟 2，直到 Q 表不再劇烈變化（收斂）
 
-​	初始化Q表為全0，agent隨機采取一个action，并使用TD來計算其Q值并更新Q表。隨後每次有$\epsilon$的概率隨機選擇一个action以及$1-\epsilon$的概率查Q表并采取Q值最大的那个action，不斷重覆該步驟直至Q表收斂
+​	初始化Q表為全0，agent隨機采取一个action，并使用TD來計算其Q值并更新Q表。隨後每次有$$\epsilon$$的概率隨機選擇一个action以及$$1-\epsilon$$的概率查Q表并采取Q值最大的那个action，不斷重覆該步驟直至Q表收斂
 
-*Q值是Reward＋future predict*	＝》$\quad Q(s, a) \leftarrow Q(s, a) + \alpha [r + \gamma \mathbf{\max_{a'} Q(s', a')} - Q(s, a)]$
+*Q值是Reward＋future predict*	＝》$$\quad Q(s, a) \leftarrow Q(s, a) + \alpha [r + \gamma \mathbf{\max_{a'} Q(s', a')} - Q(s, a)]$$
 
 ###### 11.4   Q-Learning與SARSA的區別
 
 - Q-Learning：理論最優解，到達next state後會predict你選最優的下一个action（無論你最終選沒選那个最優的），并用最優的來計算上一步的Q-value
   - 收斂慢，但會得到最優解
-  - $Q(s, a) \leftarrow Q(s, a) + \alpha [r + \gamma \mathbf{\max_{a'} Q(s', a')} - Q(s, a)]$
+  - $$Q(s, a) \leftarrow Q(s, a) + \alpha [r + \gamma \mathbf{\max_{a'} Q(s', a')} - Q(s, a)]$$
   - off-policy
 - SARSA：考慮實際的選擇，計算時必須基於next state的action來更新上一步的Q-value
   - 收斂快，會得到一个次優解，更安全
-  - $Q(s, a) \leftarrow Q(s, a) + \alpha [r + \gamma \mathbf{Q(s', a')} - Q(s, a)]$
+  - $$Q(s, a) \leftarrow Q(s, a) + \alpha [r + \gamma \mathbf{Q(s', a')} - Q(s, a)]$$
   - on-policy
 
 ###### 11.5   RL與有監督學習對比
