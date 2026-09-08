@@ -3,6 +3,7 @@
    ======================================== */
 
 /* Import CSS Modules */
+@import '../lib/katex/katex.min.css';
 @import 'variables.css';
 @import 'base.css';
 @import 'layout.css';
@@ -10,3 +11,17 @@
 @import 'post.css';
 @import 'animations.css';
 @import 'effects.css';
+
+/* Long formulas scroll within the article on narrow screens. */
+.post-content .katex {
+  display: inline-block;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  vertical-align: middle;
+  padding: 0.15em 0;
+}
+
+.post-content .katex-display > .katex {
+  display: block;
+}

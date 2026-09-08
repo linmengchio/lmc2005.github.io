@@ -89,6 +89,8 @@ body.post-page {
 
 /* Post Container - Full Width */
 .post-container-full {
+  width: 100%;
+  min-width: 0;
   max-width: 1100px;
   margin: 0 auto;
   background: var(--color-surface);

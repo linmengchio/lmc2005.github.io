@@ -23,7 +23,7 @@ description: including the basic concept of ML, DL, RL.
 ###### 1.1.2   Loss函數
 
 1. MSE ： $Loss = \frac{1}{N}\sum_{i=1}^{N}(y_i-\hat{y_i})^2$
-2. Cross-Entropy ： $Loss = -\frac{1}{N}\sum_{i=1}^{N}[y_ilog(\hat{y_i}) + (1-y_i)log(1-\hat{y_i})]$
+2. Cross-Entropy ： $Loss = -\frac{1}{N}\sum_{i=1}^{N}[y_i\log(\hat{y}_i) + (1-y_i)\log(1-\hat{y}_i)]$
 
 
 
