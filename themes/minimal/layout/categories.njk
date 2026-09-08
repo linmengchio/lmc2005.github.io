@@ -1,0 +1,12 @@
+{% extends '_layout.njk' %}
+
+{% block content %}
+<header class="header">
+  <h1 class="header-title">Categories</h1>
+</header>
+<ul>
+  {% for category in site.categories.toArray() %}
+  <li><a href="{{ url_for(category.path) }}">{{ category.name }}</a> ({{ category.length }})</li>
+  {% endfor %}
+</ul>
+{% endblock %}

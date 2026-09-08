@@ -1,0 +1,12 @@
+{% extends '_layout.njk' %}
+
+{% block content %}
+<header class="header">
+  <h1 class="header-title">Tags</h1>
+</header>
+<ul>
+  {% for tag in site.tags.toArray() %}
+  <li><a href="{{ url_for(tag.path) }}">{{ tag.name }}</a> ({{ tag.length }})</li>
+  {% endfor %}
+</ul>
+{% endblock %}
