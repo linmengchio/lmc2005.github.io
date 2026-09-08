@@ -235,7 +235,7 @@ eval_steps: 500                   # [評估步數]：每訓練 500 步，就在�
   - 這是實際訓練中每次從數據集中抽取用於訓練的樣本數
 - `Number of trainable parameters`為可訓練的參數量
 - `Total optimization steps`（***Iteration***） 為總權重更新次數，即整個訓練過程中，模型權重將被更新的總次數。
-  - $$\frac{總樣本數}{有效批次大小}$$×Num Epochs
+  - $\frac{\text{總樣本數}}{\text{有效批次大小}}$×Num Epochs
 
 
 
