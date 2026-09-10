@@ -17,7 +17,7 @@ source_file: junior_first/Big_Data/課設實驗3/大數據課設/experiment3.md
 
 2. 在创建项目中新建Maven并选择下载JDK1.8，并将项目命名为WordCount，项目结构如图
 
-   <img src="/images/junior_first/Big_Data/%E8%AA%B2%E8%A8%AD%E5%AF%A6%E9%A9%973/%E5%A4%A7%E6%95%B8%E6%93%9A%E8%AA%B2%E8%A8%AD/%E5%BD%B1%E5%83%8F10-29-25%2013.02.png" alt="1" style="zoom:25%;" />
+
 
 二、实验步骤
 
@@ -90,7 +90,7 @@ http://maven.apache.org/xsd/maven-4.0.0.xsd">
 
 检查所需的依赖包是否都已成功导入
 
-<img src="/images/junior_first/Big_Data/%E8%AA%B2%E8%A8%AD%E5%AF%A6%E9%A9%973/%E5%A4%A7%E6%95%B8%E6%93%9A%E8%AA%B2%E8%A8%AD/%E5%BD%B1%E5%83%8F10-29-25%2013.09.png" alt="2" style="zoom:25%;" />
+
 
 2. 在java文件中新建名为org.bupt.lmc_2023211248.wordcount的包，并在包中新建三个java类，分别是WordCountMapper, WordCountReducer, WordCountDriver, 代码如下：
 
@@ -210,14 +210,14 @@ public class WordCountDriver {
 
 3. 完成java类的代码编写后，使用Maven来进行打包，点击右边的"m"中Lifecycle的package来进行打包，控制台此时会打印日志，由图可见文件已打包成功
 
-<img src="/images/junior_first/Big_Data/%E8%AA%B2%E8%A8%AD%E5%AF%A6%E9%A9%973/%E5%A4%A7%E6%95%B8%E6%93%9A%E8%AA%B2%E8%A8%AD/%E5%BD%B1%E5%83%8F10-29-25%2012.55.png" alt="4" style="zoom:20%;" />
+
 
 4. 在文件目录的target文件夹中检查是否存在后缀为.jar的包，存在即代表已成功打包。
 5. 启动华为云的3台服务器，并使用scp命令将jar包以及jianai文件传送到服务器0的root目录下
 
-<img src="/images/junior_first/Big_Data/%E8%AA%B2%E8%A8%AD%E5%AF%A6%E9%A9%973/%E5%A4%A7%E6%95%B8%E6%93%9A%E8%AA%B2%E8%A8%AD/%E5%BD%B1%E5%83%8F10-29-25%2013.23.png" alt="5" style="zoom:25%;" />
 
-<img src="/images/junior_first/Big_Data/%E8%AA%B2%E8%A8%AD%E5%AF%A6%E9%A9%973/%E5%A4%A7%E6%95%B8%E6%93%9A%E8%AA%B2%E8%A8%AD/%E5%BD%B1%E5%83%8F10-29-25%2013.25.png" alt="6" style="zoom:25%;" />
+
+
 
 6. 在服务器0对jianai文件进行解压后启动HDFS，启动命令如下：
 
@@ -236,23 +236,23 @@ hdfs dfs -put jianai /data/
 
 检查文件上传情况
 
-![7](/images/junior_first/Big_Data/%E8%AA%B2%E8%A8%AD%E5%AF%A6%E9%A9%973/%E5%A4%A7%E6%95%B8%E6%93%9A%E8%AA%B2%E8%A8%AD/%E5%BD%B1%E5%83%8F10-29-25%2013.35.png)
+
 
 8. 在服务器0上使用Hadoop jar命令来运行jar包
 
 运行后发现报错了，错误信息如下，是由于内存不够导致的，修改pom文件即可
 
-![8](/images/junior_first/Big_Data/%E8%AA%B2%E8%A8%AD%E5%AF%A6%E9%A9%973/%E5%A4%A7%E6%95%B8%E6%93%9A%E8%AA%B2%E8%A8%AD/%E5%BD%B1%E5%83%8F10-29-25%2013.48.png)
+
 
 文件內容如下
 
-![9](/images/junior_first/Big_Data/%E8%AA%B2%E8%A8%AD%E5%AF%A6%E9%A9%973/%E5%A4%A7%E6%95%B8%E6%93%9A%E8%AA%B2%E8%A8%AD/%E5%BD%B1%E5%83%8F10-29-25%2013.55.png)
+
 
 随后将配置同步到所有Node Manager上，并重启HDFS和yarn
 
 再次执行Hadoop jar命令，执行结果如图
 
-![9](/images/junior_first/Big_Data/%E8%AA%B2%E8%A8%AD%E5%AF%A6%E9%A9%973/%E5%A4%A7%E6%95%B8%E6%93%9A%E8%AA%B2%E8%A8%AD/%E5%BD%B1%E5%83%8F10-29-25%2014.07.png)
+
 
 9. 在服务器0中执行如下命令来过滤出所有带有love的词频统计
 
@@ -262,7 +262,7 @@ hdfs dfs -cat /output/part-r-00000 | grep love
 
 结果如图
 
-![10](/images/junior_first/Big_Data/%E8%AA%B2%E8%A8%AD%E5%AF%A6%E9%A9%973/%E5%A4%A7%E6%95%B8%E6%93%9A%E8%AA%B2%E8%A8%AD/%E5%BD%B1%E5%83%8F10-29-25%2014.09.png)
+
 
 10. 使用如下命令关闭HDFS以及YARN，实验结束。
 
@@ -412,10 +412,10 @@ public class WordCountDriver {
 
 随后再次将文件打成jar包并上传到服务器0上，并再运行Hadoop jar命令，得到如下结果
 
-![11](/images/junior_first/Big_Data/%E8%AA%B2%E8%A8%AD%E5%AF%A6%E9%A9%973/%E5%A4%A7%E6%95%B8%E6%93%9A%E8%AA%B2%E8%A8%AD/%E5%BD%B1%E5%83%8F10-29-25%2014.34.png)
+
 
 执行如下命令后可看到过滤并排序后的结果
 
-![12](/images/junior_first/Big_Data/%E8%AA%B2%E8%A8%AD%E5%AF%A6%E9%A9%973/%E5%A4%A7%E6%95%B8%E6%93%9A%E8%AA%B2%E8%A8%AD/%E5%BD%B1%E5%83%8F10-29-25%2014.37.png)
+
 
 到此所有实验结束，关闭yarn和hdfs。

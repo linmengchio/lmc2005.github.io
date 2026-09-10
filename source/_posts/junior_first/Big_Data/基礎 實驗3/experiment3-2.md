@@ -26,41 +26,41 @@ start-hbase.sh
 3. 执行`hbase shell`來进⼊hbase shell
 4. 使用`create 'student',{NAME=>'stuinfo'},{NAME=>'course'}`来创建表格，并用`describe 'student'`来查看表结构
 
-<img src="/images/junior_first/Big_Data/%E5%9F%BA%E7%A4%8E%20%E5%AF%A6%E9%A9%973/2-1.png" style="zoom:25%;" />
 
-<img src="/images/junior_first/Big_Data/%E5%9F%BA%E7%A4%8E%20%E5%AF%A6%E9%A9%973/2-2.png" style="zoom:25%;" />
+
+
 
 3. 执行`alter 'student',{NAME=>'course',VERSIONS=>3}`来修改列结构，并再次查看表结构情况
 
-<img src="/images/junior_first/Big_Data/%E5%9F%BA%E7%A4%8E%20%E5%AF%A6%E9%A9%973/2-3.png" style="zoom:25%;" />
 
-<img src="/images/junior_first/Big_Data/%E5%9F%BA%E7%A4%8E%20%E5%AF%A6%E9%A9%973/2-4.png" style="zoom:25%;" />
+
+
 
 4. 使用put命令向表中插⼊四条数据
 
-<img src="/images/junior_first/Big_Data/%E5%9F%BA%E7%A4%8E%20%E5%AF%A6%E9%A9%973/2-5.png" style="zoom:25%;" />
 
-<img src="/images/junior_first/Big_Data/%E5%9F%BA%E7%A4%8E%20%E5%AF%A6%E9%A9%973/2-6.png" style="zoom:25%;" />
+
+
 
 5. 使用`scan 'student'`命令来检查插⼊结果
 
-<img src="/images/junior_first/Big_Data/%E5%9F%BA%E7%A4%8E%20%E5%AF%A6%E9%A9%973/2-7.png" style="zoom:25%;" />
+
 
 6. 执行`scan 'student', {COLUMN=>'stuinfo:sex'}`检查单列的插⼊结果是否正确
 
-<img src="/images/junior_first/Big_Data/%E5%9F%BA%E7%A4%8E%20%E5%AF%A6%E9%A9%973/2-8.png" style="zoom:25%;" />
+
 
 7. 更新数据，将englist列的值减5，使用put命令重新一条一条插⼊
 
-<img src="/images/junior_first/Big_Data/%E5%9F%BA%E7%A4%8E%20%E5%AF%A6%E9%A9%973/2-9.png" style="zoom:25%;" />
+
 
 8. 执行`get 'student','1','course'`查询第"1"⾏course列簇的信息, `get 'student','1','course:english'` 查询第"1"⾏course列簇中english列的信息，执行`get 'student','1`命令来查看第一行的结果。这里只给出第一行的查询结果
 
-<img src="/images/junior_first/Big_Data/%E5%9F%BA%E7%A4%8E%20%E5%AF%A6%E9%A9%973/2-10.png" style="zoom:25%;" />
+
 
 9. 执行`count 'student'`来查看有多少行数据
 
-<img src="/images/junior_first/Big_Data/%E5%9F%BA%E7%A4%8E%20%E5%AF%A6%E9%A9%973/2-11.png" style="zoom:45%;" />
+
 
 10. 先执行`disable 'student'`再执行`drop ''student`可把表格刪除
 11. 修改主机的`/etc/hosts`的內容
@@ -177,11 +177,11 @@ public class HBaseTest {
 
 13. 在hbase shell中使用list命令可见创建了一个test_Table的表
 
-![](/images/junior_first/Big_Data/%E5%9F%BA%E7%A4%8E%20%E5%AF%A6%E9%A9%973/2-12.png)
+
 
 14. 修改java文件中调用的方法，调用deleteTable方法，再次使用list可见test_Table被删除了
 
-![](/images/junior_first/Big_Data/%E5%9F%BA%E7%A4%8E%20%E5%AF%A6%E9%A9%973/2-13.png)
+
 
 
 
@@ -191,13 +191,13 @@ public class HBaseTest {
 
 1. 使用put命令按表中的数据插⼊到student表中，结果如下
 
-<img src="/images/junior_first/Big_Data/%E5%9F%BA%E7%A4%8E%20%E5%AF%A6%E9%A9%973/expand1.png" style="zoom:25%;" />
 
-<img src="/images/junior_first/Big_Data/%E5%9F%BA%E7%A4%8E%20%E5%AF%A6%E9%A9%973/expand2.png" style="zoom:25%;" />
+
+
 
 2. 使用`scan 'student', {FILTER => "SingleColumnValueFilter('course', 'english', =, 'regexstring:^9[0-9]|^100')"}`命令来查询英语⼤于等于90的学⽣
 
-<img src="/images/junior_first/Big_Data/%E5%9F%BA%E7%A4%8E%20%E5%AF%A6%E9%A9%973/expand3.png" style="zoom:33%;" />
+
 
 至此所有的基础以及扩展实验都已完成。
 

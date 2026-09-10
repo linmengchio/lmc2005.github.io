@@ -35,7 +35,7 @@ HOW：
 
 
 
-<img src="/images/junior_first/OS/CH9-1.png" style="zoom:33%;" />
+
 
 
 
@@ -57,7 +57,7 @@ flowchart LR
 
 
 
-<img src="/images/junior_first/OS/CH9-2.png" style="zoom:50%;" />
+
 
 
 
@@ -71,7 +71,7 @@ flowchart LR
 4. 更新頁表映射
 5. 重新執行導致缺頁的指令
 
-<img src="/images/junior_first/OS/CH9-3.png" style="zoom:33%;" />
+
 
 
 
@@ -89,7 +89,7 @@ T為平均頁缺失的处理時間，即(page fault overhead\+ swap page out\+ s
 
    維護一个與page frames長度相同的隊列，當隊列滿的時候，時head（最早來的）的頁換出，并把需要的頁換到隊尾，整體隊列往前挪一个位
 
-   <img src="/images/junior_first/OS/CH9-4.png" style="zoom:33%;" />
+
 
    *缺點 ：*無法避免**Belady’s Anomaly**（即增加內存frame反而導致缺頁率上升）
 
@@ -109,7 +109,7 @@ T為平均頁缺失的处理時間，即(page fault overhead\+ swap page out\+ s
 
 ​	將過去一段時間中**最長時間沒被用到的頁**換出
 
-<img src="/images/junior_first/OS/CH9-5.png" style="zoom:33%;" />
+
 
 1被替換為3是因為，它最久沒被用，0在它之前被用一過一次
 
@@ -123,7 +123,7 @@ T為平均頁缺失的处理時間，即(page fault overhead\+ swap page out\+ s
 
 **新進來的永遠都是排隊尾，即使是隊頭的被替換，會整體往前挪後新元素才從尾進入**
 
-<img src="/images/junior_first/OS/CH9-6.png" style="zoom:33%;" />
+
 
 *Att:* 替換算法是分全局或局部的，局部是指只在該進程所拥有的頁框集合去做替換
 
@@ -135,7 +135,7 @@ T為平均頁缺失的处理時間，即(page fault overhead\+ swap page out\+ s
 
 若是間接接地址則需三个框
 
-<img src="/images/junior_first/OS/CH9-7.png" style="zoom:33%;" />
+
 
 所以說每个進程所用的最小框數是由指令集結構來决定的，最大框是由物理內存决定
 
@@ -149,7 +149,7 @@ T為平均頁缺失的处理時間，即(page fault overhead\+ swap page out\+ s
 2. priority allocation
    - 按進程大小以及優先權來作比例分配
 
-<img src="/images/junior_first/OS/CH9-8.png" style="zoom:33%;" />
+
 
 
 
@@ -180,13 +180,13 @@ Thrasing是在**running-waiting-ready**中不斷轉換，而Deadlock是長期处
 - **工作集** = 一個進程在過去 **τ 個時間單位（時間窗口）** 內訪問過的**頁面集合**。
 - **工作集大小** = 該集合中包含的**不同頁面的數量**
 
-<img src="/images/junior_first/OS/CH9-10.png" style="zoom:33%;" />
+
 
 
 
 ## 9.6 copy-on-write
 
-<img src="/images/junior_first/OS/CH9-9.png" style="zoom:50%;" />
+
 
 
 
@@ -200,21 +200,21 @@ Thrasing是在**running-waiting-ready**中不斷轉換，而Deadlock是長期处
 
 分配单位是1个物理内存页/页框frame
 
-<img src="/images/junior_first/OS/CH9-11.png" style="zoom:50%;" />
+
 
 e.g
 
-<img src="/images/junior_first/OS/CH9-12.png" style="zoom:33%;" />
+
 
 
 
 方案二 slab＋buddy系統：
 
-<img src="/images/junior_first/OS/CH9-13.png" style="zoom:33%;" />
+
 
 **slab采用cache來存內核對象**，當需要對象時直接從cache上取并將該對象標記為使用即可。
 
-<img src="/images/junior_first/OS/CH9-14.png" style="zoom:50%;" />
+
 
 
 
@@ -241,4 +241,3 @@ e.g
 > - 內核空間分配
 >   - buddy系統
 >   - buddy＋slab系統
-

@@ -56,11 +56,11 @@ zookeeper.connect=lmc-0-2023211248:2181,lmc-1-2023211248:2181,lmc-2-2023211248:2
 
 8. 在服务器0中测试生产者，结果如下
 
-![](/images/junior_first/Big_Data/%E8%AA%B2%E8%A8%AD%E5%AF%A6%E9%A9%976/2.png)
+
 
 9. 在服务器0中测试消费者，结果如下
 
-![](/images/junior_first/Big_Data/%E8%AA%B2%E8%A8%AD%E5%AF%A6%E9%A9%976/3.png)
+
 
 10. 使用`bin/kafka-server-stop.sh stop`关闭所有服务器的Kafka集群
 
@@ -70,7 +70,7 @@ zookeeper.connect=lmc-0-2023211248:2181,lmc-1-2023211248:2181,lmc-2-2023211248:2
 
 1. 创建一个名为spark_streaming的Scala Maven项⽬，archetype配置如下
 
-<img src="/images/junior_first/Big_Data/%E8%AA%B2%E8%A8%AD%E5%AF%A6%E9%A9%976/1.png" style="zoom:25%;" />
+
 
 2. 修改pom依賴，內容如下
 
@@ -251,11 +251,11 @@ object App {
 
 6. 开一个新的服务器0的终端，向Kafka topic中生产数据，结果如下
 
-![](/images/junior_first/Big_Data/%E8%AA%B2%E8%A8%AD%E5%AF%A6%E9%A9%976/6.png)
+
 
 7. 在另一个服务器0中可见如下结果
 
-<img src="/images/junior_first/Big_Data/%E8%AA%B2%E8%A8%AD%E5%AF%A6%E9%A9%976/7.png" style="zoom:33%;" />
+
 
 
 
@@ -349,8 +349,8 @@ object App {
 2. 上传到服务器0并重新执行上述的操作
 3. 可见结果如下图
 
-![](/images/junior_first/Big_Data/%E8%AA%B2%E8%A8%AD%E5%AF%A6%E9%A9%976/8.png)
 
-![](/images/junior_first/Big_Data/%E8%AA%B2%E8%A8%AD%E5%AF%A6%E9%A9%976/9.png)
+
+
 
 至此实验结束，关闭hdfs，yarn，Kafka，zookeeper

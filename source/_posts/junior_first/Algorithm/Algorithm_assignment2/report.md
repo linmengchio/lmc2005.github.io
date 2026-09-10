@@ -29,7 +29,7 @@ source_file: junior_first/Algorithm/Algorithm_assignment2/report.md
 
 结果如下：
 
-![](/images/junior_first/Algorithm/Algorithm_assignment2/1.png)
+
 
 
 
@@ -52,7 +52,7 @@ source_file: junior_first/Algorithm/Algorithm_assignment2/report.md
 
 结果如下：
 
-![](/images/junior_first/Algorithm/Algorithm_assignment2/2.png)
+
 
 
 
@@ -76,11 +76,10 @@ source_file: junior_first/Algorithm/Algorithm_assignment2/report.md
 
 结果如下：
 
-![](/images/junior_first/Algorithm/Algorithm_assignment2/3.png)
+
 
 
 
 ## 2. 实验结论与心得
 
 ​	通过这次实践，我深刻体会到了分治递归算法的强大之处，尤其是在将问题规模从平凡的 $O(n^2)$ 复杂度降低到 $O(n \log n)$ 乃至 $O(n)$ 时的效率提升。快排的实验让我认识到，pivot的选择对算法的实际运行性能至关重要。随机pivot虽然无法保证最坏情况，但在平均意义上表现最佳，这让我明白了随机化算法在工程实践中的价值。总而言之，这四个实验不仅检验了我对分治递归原理的掌握，也锻炼了我在复杂算法实现中进行性能优化和边界处理的能力。
-

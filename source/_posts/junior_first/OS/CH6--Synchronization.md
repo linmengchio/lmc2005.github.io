@@ -56,13 +56,13 @@ Critical-Section（臨界區）：進程的代碼段稱為臨界區/段，共享
 
 - progress （推進）：當沒有進程在臨界區內，且有進程希望進入時，必須在有限時間內做出決定，允許其中一個進程進入。（只考慮remainder區以外的所有進程）
 
-  <img src="/images/junior_first/OS/images/1.jpg" alt="1" style="zoom:20%;" />
+
 
 - bounded waiting （有界等待）：確保一個進程在提出進入臨界區的請求後，它進入臨界區的等待時間是有上限的，不會發生飢餓（Starvation）
 
 
 
-<img src="/images/junior_first/OS/images/2.jpg" alt="2" style="zoom:25%;" />
+
 
 
 
@@ -172,7 +172,7 @@ type of Semaphores
    - Only have two states ( ready, running )
    - The operations are :
 
-   <img src="/images/junior_first/OS/images/3.png" alt="3" style="zoom:25%;" />
+
 
 2. Semaphore without busy-waiting
 
@@ -182,13 +182,13 @@ type of Semaphores
 
      **important**
 
-   <img src="/images/junior_first/OS/images/4.png" alt="4" style="zoom:25%;" />
-
-   <img src="/images/junior_first/OS/images/5.png" alt="5" style="zoom:25%;" />
 
 
 
-<img src="/images/junior_first/OS/images/6.png" alt="6" style="zoom:20%;" />
+
+
+
+
 
 ​	信號量一般被初始化為最大共享資源數，故最大信號量也等於最大共享資源數。
 
@@ -200,11 +200,11 @@ type of Semaphores
 
 - 用於資源互斥 （二元信號量）
 
-  <img src="/images/junior_first/OS/images/7.png" alt="7" style="zoom:15%;" />
+
 
   - n个進程并發訪問共享資源R
   - mutex初始化為1
-  - <img src="/images/junior_first/OS/images/8.png" alt="8" style="zoom:20%;" />
+  -
 
   
 
@@ -212,7 +212,7 @@ type of Semaphores
 
 - 用於**進程同步**（信號量初值為0）
 
-  - <img src="/images/junior_first/OS/images/9.png" alt="9" style="zoom:25%;" />
+  -
 
 
 
@@ -437,5 +437,3 @@ void Customers(){
 - 條件變量（只有wait和signal两種操作）
 - 進程
 - 初始化代碼段
-
-<img src="/images/junior_first/OS/images/10.png" alt="10" style="zoom:25%;" />

@@ -77,7 +77,7 @@ CPU scheduling types :
 
 5. **MLQ**
 
-<img src="/images/junior_first/OS/images/CH5-1.png" style="zoom:15%;" />
+
 
 
 
@@ -85,7 +85,7 @@ CPU scheduling types :
 
 - Queue follow by queue, first queue has the most priority.
 
-<img src="/images/junior_first/OS/images/CH5-2.png" style="zoom:15%;" />
+
 
 if a process can not finish in the first queue, it would put to the second queue.
 
@@ -97,7 +97,7 @@ Different queues can implement different scheduling algorithms.
 
 ## 4. Multiprocessor scheduling
 
-<img src="/images/junior_first/OS/images/CH5-3.png" style="zoom:25%;" />
+
 
 
 
@@ -109,6 +109,3 @@ is a computer system, it must react event when the deadline is coming.
 
 - Hardware real time : system promise it can finish the task before the deadline.
 - Software real time : system don't promise it can finish.
-
-<img src="/images/junior_first/OS/images/CH5-4.png" style="zoom:25%;" />
-

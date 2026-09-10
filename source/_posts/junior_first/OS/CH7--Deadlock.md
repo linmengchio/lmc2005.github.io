@@ -38,7 +38,7 @@ request --> use --> release
 
 1. resource allocation graph
 
-<img src="/images/junior_first/OS/CH7-1.png" style="zoom:25%;" />
+
 
 one resource has many instance
 
@@ -57,7 +57,7 @@ if we want to break the problem of deadlock, we must break one of the conditions
 
 
 
-<img src="/images/junior_first/OS/CH7-2.png" style="zoom:25%;" />
+
 
 當每个進程都占有N-1个instance且正等待第N台instance但該instance被其他進程占用時可能出現死鎖，故答案為1＋2＋3＝6
 
@@ -83,7 +83,7 @@ if we want to break the problem of deadlock, we must break one of the conditions
 
 2. Non-preemptive change to preemptive
 
-<img src="/images/junior_first/OS/CH7-3.png" style="zoom:25%;" />
+
 
 P1 is waiting so it release the resource who held, and when the old resource is regain that the process can preempt the process who is waiting and holding the old resource.
 
@@ -181,11 +181,11 @@ Step4: use safety algorithm to check the state. if the state is safety, allocate
 
 ***The example of Banker's algorithm***
 
-<img src="/images/junior_first/OS/CH7-4.png" style="zoom:50%;" />
 
-<img src="/images/junior_first/OS/CH7-5.png" style="zoom:50%;" />
 
-<img src="/images/junior_first/OS/CH7-6.png" style="zoom:50%;" />
+
+
+
 
 
 
@@ -199,7 +199,7 @@ allow system enter deadlock state, used algorithm to find the deadlock and overc
 
 资源分配图转换成等待图，原資源分配圖存在進程與資源两个節點，而新的等待圖只存在進程節點。
 
-<img src="/images/junior_first/OS/CH7-7.png" style="zoom:50%;" />
+
 
 系統會定期調用死鎖檢測算法（即檢查等待圖中是否存在cycle）來檢測是否發生死鎖。
 

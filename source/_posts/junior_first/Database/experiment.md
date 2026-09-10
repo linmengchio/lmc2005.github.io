@@ -31,7 +31,7 @@ source_file: junior_first/Database/experiment.md
 
 ### 1. 预备工作：基础测试数据准备
 
-<img src="/images/junior_first/Database/ex2.png" style="zoom:33%;" />
+
 
 ### 2. 创建并测试存储过程
 
@@ -67,7 +67,7 @@ END;
 
 
 
-![](/images/junior_first/Database/ex1.png)
+
 
 场景A：更新二级分类（面食）打8折
 
@@ -77,7 +77,7 @@ CALL "bupt2023211248"."sp_update_product_price"(10, 0.8);
 SELECT price FROM "bupt2023211248"."商品基本信息表" WHERE product_id = 101;
 ```
 
-![](/images/junior_first/Database/ex3.png)
+
 
 场景B：更新一级分类（食品）涨价50%
 
@@ -86,7 +86,7 @@ CALL "bupt2023211248"."sp_update_product_price"(1, 1.5);
 SELECT price FROM "bupt2023211248"."商品基本信息表" WHERE product_id = 101;
 ```
 
-![](/images/junior_first/Database/ex4.png)
+
 
 #### 2) 用户注册
 
@@ -125,7 +125,7 @@ END;
 CALL "bupt2023211248"."sp_user_register"('test_user', '123', 'fail@test.com');
 ```
 
-![](/images/junior_first/Database/ex5.png)
+
 
 场景B：注册新用户
 
@@ -135,7 +135,7 @@ CALL "bupt2023211248"."sp_user_register"('new_user_2024', '123456', 'new@test.co
 SELECT * FROM "bupt2023211248"."用户基本信息表" WHERE username = 'new_user_2024';
 ```
 
-![](/images/junior_first/Database/ex6.png)
+
 
 #### 3) 添加到购物车
 
@@ -181,7 +181,7 @@ CALL "bupt2023211248"."add_to_cart"(1, 101, 2);
 SELECT * FROM "bupt2023211248"."购物车基本信息表" WHERE user_id = 1;
 ```
 
-![](/images/junior_first/Database/ex7.png)
+
 
 
 
@@ -221,7 +221,7 @@ CALL "bupt2023211248"."sp_delete_expired_orders"(30);
 SELECT * FROM "bupt2023211248"."订单基本信息表" WHERE order_id = 999;
 ~~~
 
-![](/images/junior_first/Database/ex8.png)
+
 
 #### 5) 更新默认地址
 
@@ -256,7 +256,7 @@ CALL "bupt2023211248"."update_default_address"(1, 10);
 SELECT address_id, is_default FROM "bupt2023211248"."地址基本信息表" WHERE user_id = 1;
 ```
 
-![](/images/junior_first/Database/ex9.png)
+
 
 ### 3. 创建并测试触发器
 
@@ -298,7 +298,7 @@ EXECUTE PROCEDURE func_check_product_price();
 INSERT INTO "bupt2023211248"."商品基本信息表" (product_id, name, price, stock, create_time, update_time) VALUES (201, '合法商品', 50.00, 10, now(), now()) ON CONFLICT (product_id) DO NOTHING;
 ```
 
-![](/images/junior_first/Database/ex10.png)
+
 
 测试B：更新商品价格为负数（预期报错）
 
@@ -306,7 +306,7 @@ INSERT INTO "bupt2023211248"."商品基本信息表" (product_id, name, price, s
 UPDATE "bupt2023211248"."商品基本信息表" SET price = -10.00 WHERE product_id = 201;
 ```
 
-![](/images/junior_first/Database/ex11.png)
+
 
 #### 7) 库存检查触发器
 
@@ -374,7 +374,7 @@ EXECUTE PROCEDURE func_check_stock_order();
 INSERT INTO "bupt2023211248"."购物车基本信息表" (cart_id, user_id, product_id, quantity, create_time) VALUES (801, 1, 101, 5, now()) ON CONFLICT (cart_id) DO NOTHING;
 ```
 
-![](/images/junior_first/Database/ex12.png)
+
 
 测试B：库存不足（预期报错）
 
@@ -382,7 +382,7 @@ INSERT INTO "bupt2023211248"."购物车基本信息表" (cart_id, user_id, produ
 INSERT INTO "bupt2023211248"."购物车基本信息表" (cart_id, user_id, product_id, quantity, create_time) VALUES (802, 1, 101, 9999, now());
 ```
 
-![](/images/junior_first/Database/ex13.png)
+
 
 
 
@@ -423,7 +423,7 @@ INSERT INTO "bupt2023211248"."商品分类基本信息表" VALUES (99, '空分�
 DELETE FROM "bupt2023211248"."商品分类基本信息表" WHERE category_id = 99;
 ```
 
-![](/images/junior_first/Database/ex14.png)
+
 
 测试B：删除有商品的分类（预期报错）
 
@@ -431,7 +431,7 @@ DELETE FROM "bupt2023211248"."商品分类基本信息表" WHERE category_id = 9
 DELETE FROM "bupt2023211248"."商品分类基本信息表" WHERE category_id = 10;
 ```
 
-![](/images/junior_first/Database/ex15.png)
+
 
 ### 4. 管理操作
 
@@ -443,11 +443,11 @@ DROP PROCEDURE "bupt2023211248"."add_to_cart";
 
 刪除前：
 
-![](/images/junior_first/Database/ex18.png)
+
 
 刪除後：
 
-![](/images/junior_first/Database/ex16.png)
+
 
 #### 2) 管理触发器
 
@@ -457,11 +457,11 @@ DROP TRIGGER product_price_trigger ON "bupt2023211248"."商品基本信息表";
 
 刪除前：
 
-![](/images/junior_first/Database/ex19.png)
+
 
 刪除後：
 
-![](/images/junior_first/Database/ex17.png)
+
 
 ## 五、实验总结
 
@@ -676,15 +676,14 @@ public class GaussDBConnect {
 }
 ~~~
 
-![](/images/junior_first/Database/ex2-1.png)
 
-![](/images/junior_first/Database/ex2-2.png)
 
-![](/images/junior_first/Database/ex2-3.png)
+
+
+
 
 
 
 ## 五、实验总结
 
 ​	本次实验加深了我对JDBC的理解，原来在进行后端开发的时候还能直接使用JAVA语言来操控数据库，这种直观的操作让我深刻认识到，JDBC 是连接应用逻辑层与数据持久化层的关键桥梁。我不仅掌握了基础的数据库连接，更熟练地实现了对数据的增、查、改、删操作。这次实践极大地深化了我对后端数据交互机制的理解，证明了 Java 在构建企业级应用中作为数据库操作语言的强大和灵活性，为我今后进行需要数据持久化和业务逻辑处理的后端项目开发，奠定了坚实的技术基础。
-

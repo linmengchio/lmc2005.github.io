@@ -34,7 +34,7 @@ source_file: junior_first/Big_Data/基礎 實驗3/experiment3-1.md
 
 2.3:修改conf/zoo.cfg中的配置，内容如下
 
-<img src="/images/junior_first/Big_Data/%E5%9F%BA%E7%A4%8E%20%E5%AF%A6%E9%A9%973/1.png" style="zoom:25%;" />
+
 
 2.4: 建立zookeeper的数据文件夹并编辑环境变量文件`/etc/profile.d/hadoopenv.sh`, 加入如下內容
 
@@ -68,11 +68,11 @@ echo 2 >> /opt/module/zookeeper-3.5.10/zkData/myid
 
 2.8:使用`zkServer.sh status`来查看每个服务器上的启动情况，结果如下
 
-<img src="/images/junior_first/Big_Data/%E5%9F%BA%E7%A4%8E%20%E5%AF%A6%E9%A9%973/2.png" style="zoom:25%;" />
 
-<img src="/images/junior_first/Big_Data/%E5%9F%BA%E7%A4%8E%20%E5%AF%A6%E9%A9%973/3.png" style="zoom:25%;" />
 
-<img src="/images/junior_first/Big_Data/%E5%9F%BA%E7%A4%8E%20%E5%AF%A6%E9%A9%973/4.png" style="zoom:25%;" />
+
+
+
 
 
 
@@ -82,11 +82,11 @@ echo 2 >> /opt/module/zookeeper-3.5.10/zkData/myid
 
 3.2:修改`/opt/module/hbase-2.0.6/conf/hbase-env.sh`的內容，加入如下內容
 
-<img src="/images/junior_first/Big_Data/%E5%9F%BA%E7%A4%8E%20%E5%AF%A6%E9%A9%973/5.png" style="zoom:25%;" />
+
 
 3.3:修改`hbase-site.xml`中的內容，內容如下
 
-<img src="/images/junior_first/Big_Data/%E5%9F%BA%E7%A4%8E%20%E5%AF%A6%E9%A9%973/6.png" style="zoom:25%;" />
+
 
 3.4:修改regionservers中的内容，内容为三个服务器的名字
 
@@ -102,16 +102,16 @@ export PATH=$PATH:$HBASE_HOME/bin
 
 3.7: 在服务器0先执行`start-dfs.sh`再执行`start-hbase.sh`，随后使用jps查看启动结果，结果如图
 
-<img src="/images/junior_first/Big_Data/%E5%9F%BA%E7%A4%8E%20%E5%AF%A6%E9%A9%973/7.png" style="zoom:35%;" />
 
-<img src="/images/junior_first/Big_Data/%E5%9F%BA%E7%A4%8E%20%E5%AF%A6%E9%A9%973/8.png" style="zoom:35%;" />
 
-<img src="/images/junior_first/Big_Data/%E5%9F%BA%E7%A4%8E%20%E5%AF%A6%E9%A9%973/9.png" style="zoom:35%;" />
+
+
+
 
 
 
 3.8: 执行`hbase shell`后执行`list`，结果如图
 
-<img src="/images/junior_first/Big_Data/%E5%9F%BA%E7%A4%8E%20%E5%AF%A6%E9%A9%973/10.png" style="zoom:35%;" />
+
 
 3.9:随后按该顺序hbase -> hdfs -> zookeeper关闭

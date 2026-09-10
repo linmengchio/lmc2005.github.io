@@ -100,7 +100,7 @@ source_file: junior_first/Database/CH2.md
 
 5. **Cartesian Product**
    將兩個關係中的所有元組進行兩兩組合
-   ![1](/images/junior_first/Database/images/1.png)
+
 
    
 
@@ -116,5 +116,5 @@ source_file: junior_first/Database/CH2.md
 
 8. **Division**
    找出完全滿足另一個關係所有條件的元組。通常用於表達「所有」或「全部」的查詢需求
-   ![2](/images/junior_first/Database/images/2.png)
+
     先找出所有R1中的候選人，若候選人的公共屬性的集合是R2的全集時符合

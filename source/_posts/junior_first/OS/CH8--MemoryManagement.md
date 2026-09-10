@@ -86,7 +86,7 @@ Logical Memory由**頁號 p**＋**頁偏移量 d**組成。
 
 CPU 產生 (p, d) → 使用 p 查頁表 → 得到頁框號 f → 物理地址 = $f*2^n + d$
 
-<img src="/images/junior_first/OS/CH8-1.png" style="zoom:33%;" />
+
 
 ***使用p的10進制數作索引在頁表（慢表）中查詢對應的頁框***
 
@@ -94,7 +94,7 @@ CPU 產生 (p, d) → 使用 p 查頁表 → 得到頁框號 f → 物理地址 
 
 故完整的物理地址為11001
 
-<img src="/images/junior_first/OS/CH8-2.png" style="zoom:33%;" />
+
 
 
 
@@ -106,7 +106,7 @@ TLB中包含頁號以及其對應的頁框號
 
 TLB可并行查以及其訪問速度遠快於頁表。
 
-<img src="/images/junior_first/OS/CH8-3.png" style="zoom:33%;" />
+
 
 **EAT（有效訪問時間）**
 
@@ -120,7 +120,7 @@ TLB未命中：總存取時間 ＝ TLB 查詢時間 ϵ + 頁表記憶體存取 +
 
 #### Memory Protection
 
-<img src="/images/junior_first/OS/CH8-4.png" style="zoom:33%;" />
+
 
 采用valid-invalid bit劃定進程的**地址範圍**以及使用privilege bit來控制每個頁框的**存取方式**（唯讀、讀寫、執行）
 
@@ -139,14 +139,10 @@ TLB未命中：總存取時間 ＝ TLB 查詢時間 ϵ + 頁表記憶體存取 +
 
 將原有的一級拆為兩級，拆後的第一級是外頁表，必須load到memory中的，而第二級的內頁表就只需load所需的即可，降低了對memory的占用。
 
-<img src="/images/junior_first/OS/CH8-5.png" style="zoom:33%;" />
 
-<img src="/images/junior_first/OS/CH8-6.png" style="zoom:33%;" />
+
+
 
 #### Hash Page Table
 
 頁框中包含多个頁，故在mapping時會有多个頁map到同一个頁框，所以可用Hash Table替代Page Table來完成。Hash Table中存的條目會比Page Table更少
-
-
-
-<img src="/images/junior_first/OS/CH8-7.png" style="zoom:33%;" />

@@ -65,13 +65,13 @@ source_file: junior_first/ML/mid_project/report.md
 | 已删除高相关特征 | 195      | 0.01        | 0.16        | 0.83      |
 | 未删除高相关特征 | 304      | 0.04        | 0.18        | 0.79      |
 
-![](/images/junior_first/ML/mid_project/1.png)
+
 
 ​												已删除高相关特征
 
 
 
-![](/images/junior_first/ML/mid_project/2.png)
+
 
 ​												未删除高相关特征
 
@@ -106,15 +106,15 @@ source_file: junior_first/ML/mid_project/report.md
 
 ​												**max_iter=5 -- 欠拟合**
 
-![](/images/junior_first/ML/mid_project/3.png)
+
 
 ​												**max_iter=500 -- 过拟合**
 
-![](/images/junior_first/ML/mid_project/4.png)
+
 
 ​												**max_iter=5000 -- 过拟合**
 
-![](/images/junior_first/ML/mid_project/5.png)
+
 
 
 

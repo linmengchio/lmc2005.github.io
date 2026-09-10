@@ -9,9 +9,9 @@ permalink: junior-first/os/assignment/deadlock/
 source_file: junior_first/OS/Assignment/Deadlock.md
 ---
 
-![](/images/junior_first/OS/Assignment/Deadlock-1.png)
 
-![](/images/junior_first/OS/Assignment/Deadlock-2.png)
+
+
 
 1. Can request for (3,3,0) by $P_4$ be granted?
 
@@ -55,9 +55,9 @@ so the request cannot be granted.
 
 
 
-![](/images/junior_first/OS/Assignment/Deadlock-3.png)
 
-![](/images/junior_first/OS/Assignment/Deadlock-4.png)
+
+
 
 Answer:
 

@@ -34,7 +34,7 @@ PCB is the unique identification of Process, if the process was killed, the PCB 
 
 ## 2. Process switch
 
-<img src="/images/junior_first/OS/images/CH3-1.png" style="zoom:20%;" />
+
 
 context switch: save the current process into PCB and reload a process
 
@@ -50,7 +50,7 @@ context switch: save the current process into PCB and reload a process
 4. waiting : event occur
 5. terminated : finished process
 
-<img src="/images/junior_first/OS/images/CH3-2.png" style="zoom:25%;" />
+
 
 
 
@@ -86,7 +86,7 @@ $M = m + ready_{queue} + device_{queue}$
 
 When *CPU is leisurely* it work
 
-<img src="/images/junior_first/OS/images/CH3-3.png" style="zoom:20%;" />
+
 
 
 
@@ -106,7 +106,7 @@ When *CPU is leisurely* it work
 - the son is the copier of father
 - data of the son loaded into the new code segment
 
-<img src="/images/junior_first/OS/images/CH3-4.png" style="zoom:15%;" />
+
 
 fork() : create a new process, return value = 0 signify it is a son process else if > 0 that is father process.
 
@@ -140,6 +140,3 @@ abort() : father kill the son process
 
 - OS must provide ***send()*** and ***receive()***  methods for every process to communicate.
 - direct or undirect, undirect should use ***mailbox***.
-
-
-

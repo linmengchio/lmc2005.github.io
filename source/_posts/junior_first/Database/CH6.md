@@ -42,13 +42,13 @@ ER模型是一種概念數據模型，可用於概念模型的設計，其使用
 1. one to one
 2. one to many 
 
-<img src="/images/junior_first/Database/1.png" style="zoom:15%;" />
+
 
 3. many to one
 
 4. many to many
 
-<img src="/images/junior_first/Database/2.png" style="zoom:15%;" />
+
 
 
 
@@ -69,7 +69,7 @@ ER模型是一種概念數據模型，可用於概念模型的設計，其使用
 
 - l..h表示最小與最大的對應情況（l為1表示全部參與，h為1表示one to one）
 
-<img src="/images/junior_first/Database/%E5%BD%B1%E5%83%8F11-14-25%2013.57.png" style="zoom:25%;" />
+
 
 Mapping = [$h_b, h_a$]
 
@@ -89,23 +89,23 @@ constaints == > la=0 partial, la=1 full
 
 **one to one --＞** 將一表的主鍵作外鍵加到另一表中，雙線的那邊優先被加
 
-<img src="/images/junior_first/Database/CH6-4.png" style="zoom:25%;" />
+
 
 **one to many -->**  將『1』的主鍵作外鍵加到『n』作外鍵，關係集本身若有屬性也一同加入。
 
 若有雙線，則是1端主鍵加入n端
 
-<img src="/images/junior_first/Database/CH6-5.png" style="zoom:25%;" />
+
 
 **many to many -->** 與两邊實體的主鍵都選作為自己的屬性
 
-<img src="/images/junior_first/Database/CH6-6.png" style="zoom:25%;" />
+
 
 
 
 三个及以上的實體
 
-<img src="/images/junior_first/Database/CH6-7.png" style="zoom:25%;" />
+
 
 4. **多值屬性**
 
@@ -122,9 +122,9 @@ constaints == > la=0 partial, la=1 full
 
 **ER圖的符號**
 
-<img src="/images/junior_first/Database/CH6-8.png" style="zoom:25%;" />
 
-<img src="/images/junior_first/Database/CH6-9.png" style="zoom:25%;" />
+
+
 
 "必包含至少1"使用雙線
 
@@ -158,26 +158,3 @@ constaints == > la=0 partial, la=1 full
 
 
 ### 6. 數據庫設計
-
-<img src="/images/junior_first/Database/3.png" style="zoom:25%;" />
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

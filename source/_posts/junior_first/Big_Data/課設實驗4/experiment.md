@@ -196,17 +196,17 @@ public class MapreduceTest {
 
 3. 使用maven的lifecycle中的package来将文件打成jar包，由控制台输出可见打包成功
 
-<img src="/images/junior_first/Big_Data/%E8%AA%B2%E8%A8%AD%E5%AF%A6%E9%A9%974/%E5%BD%B1%E5%83%8F12-17-25%2013.26.png" style="zoom:25%;" />
+
 
 4. 在文件的target目录中可看到打包完成的文件
 
 5. 使用scp命令将jar包与data_input.zip文件都上传到服务器0的exp_4目录中
 
-   ![](/images/junior_first/Big_Data/%E8%AA%B2%E8%A8%AD%E5%AF%A6%E9%A9%974/b-1.png)
+
 
 6. 使用unzip将data_input.zip解压至data_input目录中
 
-   <img src="/images/junior_first/Big_Data/%E8%AA%B2%E8%A8%AD%E5%AF%A6%E9%A9%974/b-2.png" style="zoom:33%;" />
+
 
 7. 在服务器0上使用start-dfs.sh运行起hdfs
 
@@ -214,11 +214,11 @@ public class MapreduceTest {
 
 9. 在服务器0上运行来运行jar文件中的MapreduceTest，运行结果如下
 
-<img src="/images/junior_first/Big_Data/%E8%AA%B2%E8%A8%AD%E5%AF%A6%E9%A9%974/b-3.png" style="zoom:25%;" /> 
+
 
 10. 使用cat命令来检查data_output中的结果
 
-<img src="/images/junior_first/Big_Data/%E8%AA%B2%E8%A8%AD%E5%AF%A6%E9%A9%974/b-4.png" style="zoom:25%;" />
+
 
 
 
@@ -366,13 +366,13 @@ public class MapreduceTest3 { // 新類名為 MapreduceTest3
 
 2. 执行hadoop jar命令来运行Mapreducextra类
 
-<img src="/images/junior_first/Big_Data/%E8%AA%B2%E8%A8%AD%E5%AF%A6%E9%A9%974/b-5.png" style="zoom:25%;" />
+
 
 
 
 3. 使用cat命令来查看data_output_tra中的内容，结果如下
 
-<img src="/images/junior_first/Big_Data/%E8%AA%B2%E8%A8%AD%E5%AF%A6%E9%A9%974/b-6.png" style="zoom:25%;" />
+
 
 由图可见按字母顺序排了序，至此所有实验结束，使用stop-dfs.sh来关闭hdfs以及使用stop-yarn.sh来关闭yarn
 

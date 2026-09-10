@@ -15,7 +15,7 @@ source_file: junior_first/Database/CH7.md
 
 #### 1. function dependency
 
-<img src="/images/junior_first/Database/CH7-1.png" style="zoom:33%;" />
+
 
 e.g
 
@@ -35,7 +35,7 @@ t1(ID) = t2(ID) => t1(name) = t2(name)
 
 2. 候選鍵（最小的超鍵）：
 
-   <img src="/images/junior_first/Database/CH7-2.png" style="zoom:25%;" />
+
 
 即K的屬性集可唯一决定一个元組，且其屬性集的所有子集都無法决定一个元組
 
@@ -47,7 +47,7 @@ t1(ID) = t2(ID) => t1(name) = t2(name)
 
 #### 2. trivial dependency 平凡依賴
 
-<img src="/images/junior_first/Database/CH7-3.png" style="zoom:35%;" />
+
 
 左右兩邊都存在同樣的屬性時
 
@@ -55,31 +55,31 @@ t1(ID) = t2(ID) => t1(name) = t2(name)
 
 #### 3. 部分依賴
 
-<img src="/images/junior_first/Database/CH7-4.png" style="zoom:33%;" />
+
 
 
 
 #### 4. 函數依賴閉包
 
-<img src="/images/junior_first/Database/CH7-5.png" style="zoom:50%;" />
+
 
 ***邏輯推導 :***
 
-<img src="/images/junior_first/Database/CH7-6.png" style="zoom:33%;" />
 
-<img src="/images/junior_first/Database/CH7-8.png" style="zoom:33%;" />
+
+
 
 
 
 e.g
 
-<img src="/images/junior_first/Database/CH7-7.png" style="zoom:33%;" />
+
 
 
 
 #### 5. 屬性集閉包
 
-<img src="/images/junior_first/Database/CH7-9.png" style="zoom:33%;" />
+
 
 ***計算屬性集閉包 $$\alpha^+$$***
 
@@ -89,7 +89,7 @@ Step2: 當$\alpha^+$有變化時進行循環，遍歷F中的每个依賴 β→γ
 
 e.g
 
-<img src="/images/junior_first/Database/CH7-10.png" style="zoom:33%;" />
+
 
 **屬性集閉包的作用**
 
@@ -115,7 +115,7 @@ e.g
 
 這里的等價指的是兩者的***閉包等價***
 
-<img src="/images/junior_first/Database/CH7-11.png" style="zoom:33%;" />
+
 
 RHS指的是右側冗余
 
@@ -123,21 +123,21 @@ RHS指的是右側冗余
 
 ***由F計算出$F_c$***
 
-<img src="/images/junior_first/Database/CH7-15.png" style="zoom:33%;" />
+
 
 
 
 e.g
 
-<img src="/images/junior_first/Database/CH7-16.png" style="zoom:50%;" />
+
 
 #### 7. 無關屬性Extraneous Attributes
 
-<img src="/images/junior_first/Database/CH7-12.png" style="zoom:50%;" />
+
 
 e.g
 
-<img src="/images/junior_first/Database/CH7-13.png" style="zoom:50%;" />
+
 
 若$(AD)^+$中包含B則代表從原F中可由其他依賴（未被刪的依賴）推出新的依賴AD->B，證明原F邏輯蘊含了F'，所以C是無關屬性
 
@@ -145,7 +145,7 @@ e.g
 
 判斷算法：
 
-<img src="/images/junior_first/Database/CH7-14.png" style="zoom:50%;" />
+
 
 
 
@@ -302,10 +302,8 @@ Step 4: 當D中沒有不滿足BCNF時停止
 >
 > 7. 判斷無損分解
 >
-> <img src="/images/junior_first/Database/CH7-17.png" style="zoom:50%;" />
+>
 >
 > 8. 判定分解是否是函數依賴保持的
 >
-> <img src="/images/junior_first/Database/CH7-18.png" style="zoom:50%;" />
-
-
+>

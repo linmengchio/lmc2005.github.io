@@ -30,7 +30,7 @@ source_file: junior_first/Database/數據庫實驗二、三/experiment_2.md
 
 1. 进入华为云控制台，在开发工具中登录后进入自己数据库的对象列表，随后导入数据列表，数据有相互约束的原因所以必须创建一个TABLE导入一次，不可一次全创建和导入。导入结果如下图
 
-   <img src="/images/junior_first/Database/%E6%95%B8%E6%93%9A%E5%BA%AB%E5%AF%A6%E9%A9%97%E4%BA%8C%E3%80%81%E4%B8%89/%E5%BD%B1%E5%83%8F10-26-25%2022.03.png" alt="1" style="zoom:20%;" />
+
 
 2. 进入"商品分类基本信息表"并在SQL窗口通过如下SQL命令来增加名为"备注"且数据类型为varchar的列
 

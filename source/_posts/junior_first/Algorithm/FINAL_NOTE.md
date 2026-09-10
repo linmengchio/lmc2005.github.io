@@ -406,7 +406,7 @@ source_file: junior_first/Algorithm/FINAL_NOTE.md
 >
 > **Time complexity** ： $O(n!)$
 >
-> <img src="/images/junior_first/Algorithm/CH5-10.png" style="zoom:25%;" />
+>
 >
 > - 約束函數（左）：兩點間是否連通可達
 > - 限界函數（右）：$cw + w(x[i-1], x[i]) < bestw$
@@ -447,11 +447,10 @@ source_file: junior_first/Algorithm/FINAL_NOTE.md
 >
 > ​	若選擇了點1->4， 則在計算點1和點4的值時必須包含它們間的邊的值，并再選一條最短的邊
 >
-> <img src="/images/junior_first/Algorithm/CH5-11.png" style="zoom:25%;" />
 >
-> <img src="/images/junior_first/Algorithm/IMG_0405.jpeg" style="zoom:35%;" />
+>
+>
 >
 > 只有涉及被選擇的邊的兩點，才會被約束，其約束為給出的兩邊長度中必須有一條是被選擇的邊，另一條是最短的邊
 >
 > *每次選活點表中lb最小的進行廣度優先，直至表中存在葉結點且沒有其他結點比葉結點的lb更小時結束*
-

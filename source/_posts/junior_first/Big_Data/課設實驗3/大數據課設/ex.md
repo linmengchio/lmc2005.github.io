@@ -33,7 +33,7 @@ YARN_CONF_DIR=/opt/module/hadoop-2.7.7/etc/hadoop
 
 5. 檢查`/opt/module/hadoop-2.7.7/etc/hadoop/yarn-site.xml`中是否有如下配置
 
-<img src="/images/junior_first/Big_Data/%E8%AA%B2%E8%A8%AD%E5%AF%A6%E9%A9%973/%E5%A4%A7%E6%95%B8%E6%93%9A%E8%AA%B2%E8%A8%AD/%E5%BD%B1%E5%83%8F11-12-25%2013.18.png" style="zoom:25%;" />
+
 
 6. 創建`/etc/profile.d/sparkenv.sh`文件，并加入以下內容
 
@@ -128,9 +128,9 @@ http://maven.apache.org/xsd/maven-4.0.0.xsd">
 4. 在main目錄下創建名為scala的文件夾，并使其為資源根目錄
 5. 在Project structure Libraies中新增一个Scala SDK，并下載其2.11.12版本
 
-<img src="/images/junior_first/Big_Data/%E8%AA%B2%E8%A8%AD%E5%AF%A6%E9%A9%973/%E5%A4%A7%E6%95%B8%E6%93%9A%E8%AA%B2%E8%A8%AD/%E5%BD%B1%E5%83%8F11-12-25%2012.36%20(1).png" style="zoom:25%;" />
 
-<img src="/images/junior_first/Big_Data/%E8%AA%B2%E8%A8%AD%E5%AF%A6%E9%A9%973/%E5%A4%A7%E6%95%B8%E6%93%9A%E8%AA%B2%E8%A8%AD/%E5%BD%B1%E5%83%8F11-12-25%2012.37.png" style="zoom:25%;" />
+
+
 
 6. 在scala目錄下創建一个名為org.bupt.lmc2023211248的目錄，并創建一个名為App的Object類
 7. 類中內容如下
@@ -193,7 +193,7 @@ object App {
 8. 启動hdfs以及yarn
 9. 使用`spark-submit --class org.bupt.lmc2023211248.App --master yarn --deploy-mode client spark_ml-1.0-SNAPSHOT.jar`命令運行spark，可得最終實驗結果
 
-<img src="/images/junior_first/Big_Data/%E8%AA%B2%E8%A8%AD%E5%AF%A6%E9%A9%973/%E5%A4%A7%E6%95%B8%E6%93%9A%E8%AA%B2%E8%A8%AD/%E5%BD%B1%E5%83%8F11-12-25%2013.27.png" style="zoom:25%;" />
+
 
 
 
@@ -202,8 +202,3 @@ object App {
 可以考慮優化特征工程來提升模型對於特征的捕獲能力，比如對特征進行归一化、標準化等的操作。
 
 也可加入L1，L2正則化來使模型訓練更早的停止，有助於防止模型過擬合，也能夠提升在測試集上的準確率。
-
-
-
-
-

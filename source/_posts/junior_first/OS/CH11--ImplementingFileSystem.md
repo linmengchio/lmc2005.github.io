@@ -17,7 +17,7 @@ source_file: junior_first/OS/CH11--ImplementingFileSystem.md
 
 #### Layered File System
 
-<img src="/images/junior_first/OS/CH11-1.png" style="zoom:33%;" />
+
 
 - logical file system：提供給用戶訪問文件的接口，定義文件屬性、操作等
 - File organization module：將logical block映射為physical block，disk空閑空間分配與管理
@@ -72,7 +72,7 @@ source_file: junior_first/OS/CH11--ImplementingFileSystem.md
 
 
 
-<img src="/images/junior_first/OS/CH11-2.png" style="zoom:33%;" />
+
 
 
 
@@ -81,9 +81,9 @@ source_file: junior_first/OS/CH11--ImplementingFileSystem.md
 1. **線性列表 (Linear List)**：編程簡單，但查找文件需要線性搜索，速度慢。
 2. **哈希表 (Hash Table)**：通過哈希函數定位，查找速度快，但需處理哈希衝突 (Collisions)。
 
-<img src="/images/junior_first/OS/CH11-3.png" style="zoom:33%;" />
 
-<img src="/images/junior_first/OS/CH11-4.png" style="zoom:33%;" />
+
+
 
 
 
@@ -99,19 +99,19 @@ source_file: junior_first/OS/CH11--ImplementingFileSystem.md
      - extent間不一定是連續的，但extent內一定是連續的
    - 支持順序、隨機訪問
 
-   <img src="/images/junior_first/OS/CH11-6.png" style="zoom:25%;" />
+
 
 2. **Linked Allocation**
 
    - 用一个鏈表將所有块都串起來
    - 只支持順序訪問
 
-   <img src="/images/junior_first/OS/CH11-7.png" style="zoom:25%;" />
+
 
    - 引入FAT作優化，優化後可支持隨機訪問
      - 相當於用一个表存下disk中所有鍵表的起始地址，但仍然需要從頭開始找（但是該表是在內存中的，所以順序找很快就能找到，普通沒有FAT的需要在disk中去遍歷，需要多次IO）
 
-   <img src="/images/junior_first/OS/CH11-5.png" style="zoom:33%;" />
+
 
 3. **Indexed Allocation**
 
@@ -119,11 +119,11 @@ source_file: junior_first/OS/CH11--ImplementingFileSystem.md
      - 索引block保存了所有block所在disk中的索引
    
    
-   <img src="/images/junior_first/OS/CH11-8.png" style="zoom:25%;" />
+
 
 多級索引
 
-<img src="/images/junior_first/OS/CH11-9.png" style="zoom:25%;" />
+
 
 **分配方法的性能評估：**
 
@@ -140,7 +140,7 @@ source_file: junior_first/OS/CH11--ImplementingFileSystem.md
 
    - 使用一个向量來記錄哪些block是空的，1表示空，0表示已占用
 
-   <img src="/images/junior_first/OS/CH11-10.png" style="zoom:33%;" />
+
 
 通常一个向量會由多个字組成，字中的每一位都代表著一个block
 
@@ -148,7 +148,7 @@ source_file: junior_first/OS/CH11--ImplementingFileSystem.md
 
 
 
-<img src="/images/junior_first/OS/CH11-11.png" style="zoom:33%;" />
+
 
 字中的索引都是從0開始的，所以圖中第一个1所出現在字中的索引是11
 
@@ -160,7 +160,7 @@ source_file: junior_first/OS/CH11--ImplementingFileSystem.md
    - 通過鏈表將所有空閑空間連起來
    - 鏈表頭保存在內存中
 
-<img src="/images/junior_first/OS/CH11-12.png" style="zoom:25%;" />
+
 
 *不容易分配連續的空間*
 
@@ -172,13 +172,13 @@ source_file: junior_first/OS/CH11--ImplementingFileSystem.md
    - 每組的一第一个block保存其組內所有block的地址 
    - 每組的最後一个block保存了其下一組的所有block的地址
 
-   <img src="/images/junior_first/OS/CH11-13.png" style="zoom:33%;" />
+
 
 4. counting
    - 空闲空间列表中的每个条目记录该组中第一个块的地址及该组内空闲块的数量
    - 同一組的空間是連續的且分配時可連續分配
 
-<img src="/images/junior_first/OS/CH11-14.png" style="zoom:33%;" />
+
 
 ​	使用first、best、worst fit等方式來進行分配
 
@@ -232,4 +232,3 @@ source_file: junior_first/OS/CH11--ImplementingFileSystem.md
 >   - grouping和counting的區別在於，grouping未必是連續的內存
 > - 文件系統（如 Unix UFS）在磁盤上的佈局順序
 >   - `[ Boot Block ]` $\rightarrow$ `[ Superblock ]` $\rightarrow$`[Free Space Management]` $\rightarrow$`[ Inode/FCB Table ]` $\rightarrow$ `[Root Directory]`$\rightarrow$ `[ Data Blocks ]`
-

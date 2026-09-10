@@ -11,13 +11,13 @@ source_file: junior_first/Big_Data/Flume.md
 
 ### Flume架構
 - Flume用於數據采集，將數據源流到HDFS中
-![flume-struc](/images/junior_first/Big_Data/images/flume_struc.png)
+
 
   <br>
   
 - Source：捕獲數據并傳送到一个或多个channel中
   - 監聽外部端口并將其數據轉換為Flume event（event是Flume处理數據的最小單元，由headers及Body組成）
-![source](/images/junior_first/Big_Data/images/source.png)
+
   
   <br>
   
@@ -28,12 +28,12 @@ source_file: junior_first/Big_Data/Flume.md
 <br>
 
 - Sink：從 Channel 中讀取 Event，並將其傳輸到配置好的外部儲存或處理系統
-![Sink](/images/junior_first/Big_Data/images/Sink.png)
+
 
 
 ### Flume 使用(source netcat)
 1. 配置conf文件，定義source、channel、sink
-![conf](/images/junior_first/Big_Data/images/conf.png)
+
 2. 在conf目錄下運行flume，命令如下
 ```bash
 flume-ng agent -n a1 -c ./ -f example.conf -Dflume.root.logger=INFO,console
@@ -49,7 +49,7 @@ nc localhost 1105
 
 ### Flume 使用(source exec)監控單日志文件
 1. 配置文件如下
-![exec](/images/junior_first/Big_Data/images/exec_conf.png)
+
 2. 執行启動命令
 
 ### 監控多日志文件

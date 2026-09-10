@@ -47,17 +47,17 @@ source_file: junior_first/Big_Data/理論課實驗2/ex_2.md
 
 1. 进入华为云并开启三台服务器后，在服务器0启动hdfs，并使用jps查看进程
 
-<img src="/images/junior_first/Big_Data/%E7%90%86%E8%AB%96%E8%AA%B2%E5%AF%A6%E9%A9%972/11/1.png" style="zoom:25%;" />
 
-<img src="/images/junior_first/Big_Data/%E7%90%86%E8%AB%96%E8%AA%B2%E5%AF%A6%E9%A9%972/11/2.png" style="zoom:25%;" />
+
+
 
 2. 打开Intellij IDEA，创建一个新项目，配置如图
 
-<img src="/images/junior_first/Big_Data/%E7%90%86%E8%AB%96%E8%AA%B2%E5%AF%A6%E9%A9%972/11/3.png" style="zoom:25%;" />
+
 
 3. 修改项目的pom文件并同步maven依赖，检查是否成功导入依赖
 
-<img src="/images/junior_first/Big_Data/%E7%90%86%E8%AB%96%E8%AA%B2%E5%AF%A6%E9%A9%972/11/4.png" style="zoom:25%;" />
+
 
 4. 在org.bupt.lmc2023211248.hdfstest包下创建名为HDFSFileWriter的类，类中的内容如下
 
@@ -100,29 +100,29 @@ public static void main(String[] args) throws IOException, InterruptedException 
 
 5. 使用者maven中lifecycle的package将文件打成jar包
 
-<img src="/images/junior_first/Big_Data/%E7%90%86%E8%AB%96%E8%AA%B2%E5%AF%A6%E9%A9%972/11/5.png" style="zoom:25%;" />
+
 
 6. 在项目目录中的target里可看到打包完成的文件
 
-<img src="/images/junior_first/Big_Data/%E7%90%86%E8%AB%96%E8%AA%B2%E5%AF%A6%E9%A9%972/11/6.png" style="zoom:25%;" />
+
 
 7. 使用scp命令将jar包传送至服务器0上
 
-![](/images/junior_first/Big_Data/%E7%90%86%E8%AB%96%E8%AA%B2%E5%AF%A6%E9%A9%972/11/7.png)
+
 
 8. 在root目录下创建一个file.txt文件，并对文件写入如下的内容
 
-<img src="/images/junior_first/Big_Data/%E7%90%86%E8%AB%96%E8%AA%B2%E5%AF%A6%E9%A9%972/11/8.png" style="zoom:25%;" />
+
 
 9. 使用如下命令来运行Hadoop
 
-![](/images/junior_first/Big_Data/%E7%90%86%E8%AB%96%E8%AA%B2%E5%AF%A6%E9%A9%972/11/9.png)
+
 
 
 
 10. 随后执行如下命令可见内容输出
 
-![](/images/junior_first/Big_Data/%E7%90%86%E8%AB%96%E8%AA%B2%E5%AF%A6%E9%A9%972/11/10.png)
+
 
 
 
@@ -211,7 +211,7 @@ public class FileTreePrinter {
 
 2. 和上面实验一样，将该项目打成jar包并上传到服务器0上，并将本地的directory1也上传到服务器并进行解压
 
-![](/images/junior_first/Big_Data/%E7%90%86%E8%AB%96%E8%AA%B2%E5%AF%A6%E9%A9%972/11/expand1.png)
+
 
 可见Tree.jar与directory1
 
@@ -219,6 +219,6 @@ public class FileTreePrinter {
 
 3. 执行命令运行起Hadoop，并使用cat命令来查看运行的结果
 
-![](/images/junior_first/Big_Data/%E7%90%86%E8%AB%96%E8%AA%B2%E5%AF%A6%E9%A9%972/11/expand2.png)
+
 
 由图可见成功的格式化打印出了文件的结构目录，实验完成，关闭hdfs及所有服务器

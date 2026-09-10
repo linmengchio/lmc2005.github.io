@@ -69,7 +69,7 @@ source_file: junior_first/OS/FINAL_REVIEW.md
 
 ​	There has five states, including **new**, **ready**, **waiting**, **running**, **terminated**
 
-<img src="/images/junior_first/OS/images/CH3-2.png" style="zoom:25%;" />
+
 
 ###### 2.3   Process Switch
 
@@ -97,7 +97,7 @@ When $M < MMPD$, LTS is working, it will put a process into ready queue from job
 
 ​	STS deicde which can **put into the CPU from ready queue**
 
-<img src="/images/junior_first/OS/images/CH3-3.png" style="zoom:30%;" />
+
 
 ###### 2.5   Operations of Process
 
@@ -385,7 +385,7 @@ only applys to the resource which has only one instance
 
 ​	Recource allocation graph change to **waiting graph**, if the waiting graph exists a cycle, that is deadlock.
 
-<img src="/images/junior_first/OS/CH7-7.png" style="zoom:50%;" />
+
 
 ###### 5.3.2   for many instances in resource *
 
@@ -434,7 +434,7 @@ only applys to the resource which has only one instance
 
 CPU 產生 (p, d) → 使用 p 查頁表（轉換為10進制，找其對應的index） → 得到頁框號 f → 物理地址 = f＋d
 
-<img src="/images/junior_first/OS/CH8-1.png" style="zoom:33%;" />
+
 
 ######  6.3.1   慢表與快表（TLB）
 
@@ -456,7 +456,7 @@ TLB未命中：總存取時間 ＝ TLB 查詢時間 ϵ + 頁表memory access + �
 
 ​	一級頁表中的內容就是二級頁表所在的地方，從二級頁表中得到的內容才是真正的頁框號。先算**二級、一級頁表的條目數**來推出所占的位數，之後將CPU給出的邏輯地址按位數分割成三个部分  **（一級頁表index｜二級頁表index｜offset）**，一級頁表index中的**內容為二級頁表**，在**二級頁表上使用二級頁表index**得出真正的**頁框號**，將頁框號和offset拼接得到物理內存地址
 
-<img src="/images/junior_first/OS/F-1.png" style="zoom:45%;" />
+
 
 ###### 6.4   Virtual Memory *
 
@@ -556,7 +556,7 @@ chgrp G game 表示為game文件增加一个G群
 
 ###### 8.1   Layer File System
 
-<img src="/images/junior_first/OS/CH11-1.png" style="zoom:33%;" />
+
 
 - logical file system：提供給用戶訪問文件的接口，定義文件屬性、操作等
 - File organization module：將logical block映射為physical block，disk空閑空間分配與管理
@@ -680,16 +680,14 @@ chgrp G game 表示為game文件增加一个G群
 
 ​	樹狀結構求文件容量
 
-<img src="/images/junior_first/OS/F-2.png" style="zoom:50%;" />
+
 
 ###### 10.2   文件系統例題2
 
 ​	樹狀結構求讀取某个字節位置所用的IO次數
 
-<img src="/images/junior_first/OS/F-3.png" style="zoom:50%;" />
+
 
 ###### 10.3   文件系統例題3
 
 ​	訪問目錄中的數據所用的IO次數
-
-<img src="/images/junior_first/OS/F-4.png" style="zoom:50%;" />

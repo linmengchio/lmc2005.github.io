@@ -9,7 +9,7 @@ permalink: junior-first/os/assignment/memorymanagement/
 source_file: junior_first/OS/Assignment/MemoryManagement.md
 ---
 
-![](/images/junior_first/OS/Assignment/MM-1.png)
+
 
 First-fit:
 
@@ -47,7 +47,7 @@ Best-fit has the most efficient, because it makes all process has the own partit
 
 
 
-<img src="/images/junior_first/OS/Assignment/MM-2.png" style="zoom:100%;" />
+
 
 a. T = 2*200 =400ns
 
@@ -55,7 +55,7 @@ b. T = $0.75*200 + 0.25*(2*200)$ = 250ns
 
 
 
-![](/images/junior_first/OS/Assignment/MM-3.png)
+
 
 a. $1024*4096$ = $4^{20}$ = 4MB
 
@@ -74,4 +74,3 @@ f.  24 bit
 邏輯內存由頁號與頁offset組成，由page size可知頁offset位數，由entries可知頁數，組合起就是邏輯內存空間。
 
 物理內存由框號和框offset組成，框offset與頁offset相同，框號大小由entries中內容的位數可知（不包含valid bit）
-

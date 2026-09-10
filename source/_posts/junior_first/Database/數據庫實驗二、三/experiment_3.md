@@ -81,7 +81,7 @@ source_file: junior_first/Database/數據庫實驗二、三/experiment_3.md
 SELECT create_time FROM "订单基本信息表";
 ~~~
 
-<img src="/images/junior_first/Database/%E6%95%B8%E6%93%9A%E5%BA%AB%E5%AF%A6%E9%A9%97%E4%BA%8C%E3%80%81%E4%B8%89/images/1-1.png" alt="1-1" style="zoom:25%;" />
+
 
 1-2
 
@@ -89,7 +89,7 @@ SELECT create_time FROM "订单基本信息表";
 SELECT price FROM "订单明细基本信息表";
 ~~~
 
-<img src="/images/junior_first/Database/%E6%95%B8%E6%93%9A%E5%BA%AB%E5%AF%A6%E9%A9%97%E4%BA%8C%E3%80%81%E4%B8%89/images/1-2.png" alt="1-2" style="zoom:25%;" />
+
 
 1-3
 
@@ -98,7 +98,7 @@ SELECT * FROM "订单基本信息表"
 WHERE create_time LIKE "2023-03-% %:%:%";
 ~~~
 
-<img src="/images/junior_first/Database/%E6%95%B8%E6%93%9A%E5%BA%AB%E5%AF%A6%E9%A9%97%E4%BA%8C%E3%80%81%E4%B8%89/images/1-3.png" alt="1-3" style="zoom:25%;" />
+
 
 1-4
 
@@ -107,7 +107,7 @@ SELECT * FROM "用户基本信息表"
 WHERE username LIKE "张%" OR username LIKE "李%";
 ~~~
 
-<img src="/images/junior_first/Database/%E6%95%B8%E6%93%9A%E5%BA%AB%E5%AF%A6%E9%A9%97%E4%BA%8C%E3%80%81%E4%B8%89/images/1-4.png" alt="1-4" style="zoom:25%;" />
+
 
 1-5
 
@@ -118,7 +118,7 @@ ORDER BY
     total_amount DESC;
 ~~~
 
-<img src="/images/junior_first/Database/%E6%95%B8%E6%93%9A%E5%BA%AB%E5%AF%A6%E9%A9%97%E4%BA%8C%E3%80%81%E4%B8%89/images/1-5.png" alt="1-5" style="zoom:25%;" />
+
 
 1-6
 
@@ -132,7 +132,7 @@ FROM "订单基本信息表"
 GROUP BY user_id;
 ~~~
 
-<img src="/images/junior_first/Database/%E6%95%B8%E6%93%9A%E5%BA%AB%E5%AF%A6%E9%A9%97%E4%BA%8C%E3%80%81%E4%B8%89/images/1-6.png" alt="1-6" style="zoom:25%;" />
+
 
 1-7
 
@@ -148,7 +148,7 @@ HAVING
     COUNT(product_id) > 5;
 ~~~
 
-<img src="/images/junior_first/Database/%E6%95%B8%E6%93%9A%E5%BA%AB%E5%AF%A6%E9%A9%97%E4%BA%8C%E3%80%81%E4%B8%89/images/1-7.png" alt="1-7" style="zoom:25%;" />
+
 
 1-8
 
@@ -168,7 +168,7 @@ GROUP BY
     年龄段;
 ~~~
 
-<img src="/images/junior_first/Database/%E6%95%B8%E6%93%9A%E5%BA%AB%E5%AF%A6%E9%A9%97%E4%BA%8C%E3%80%81%E4%B8%89/images/1-8.png" alt="1-8" style="zoom:25%;" />
+
 
 1-9
 
@@ -179,7 +179,7 @@ ORDER BY
 LIMIT 5;
 ~~~
 
-<img src="/images/junior_first/Database/%E6%95%B8%E6%93%9A%E5%BA%AB%E5%AF%A6%E9%A9%97%E4%BA%8C%E3%80%81%E4%B8%89/images/1-9.png" alt="1-9" style="zoom:25%;" />
+
 
 
 
@@ -195,7 +195,7 @@ LEFT JOIN
 USING (user_id);
 ~~~
 
-<img src="/images/junior_first/Database/%E6%95%B8%E6%93%9A%E5%BA%AB%E5%AF%A6%E9%A9%97%E4%BA%8C%E3%80%81%E4%B8%89/images/2-1.png" alt="2-1" style="zoom:25%;" />
+
 
 2-2
 
@@ -211,7 +211,7 @@ ON
     C.parent_id = P.category_id;     
 ~~~
 
-<img src="/images/junior_first/Database/%E6%95%B8%E6%93%9A%E5%BA%AB%E5%AF%A6%E9%A9%97%E4%BA%8C%E3%80%81%E4%B8%89/images/2-2.png" alt="2-2" style="zoom:25%;" />
+
 
 2-3
 
@@ -227,7 +227,7 @@ ON
     A.user_id = B.user_id;  
 ~~~
 
-<img src="/images/junior_first/Database/%E6%95%B8%E6%93%9A%E5%BA%AB%E5%AF%A6%E9%A9%97%E4%BA%8C%E3%80%81%E4%B8%89/images/2-3.png" alt="2-3" style="zoom:25%;" />
+
 
 2-4
 
@@ -244,7 +244,7 @@ WHERE
     T_DETAIL.product_id = 10;
 ~~~
 
-<img src="/images/junior_first/Database/%E6%95%B8%E6%93%9A%E5%BA%AB%E5%AF%A6%E9%A9%97%E4%BA%8C%E3%80%81%E4%B8%89/images/2-4.png" alt="2-4" style="zoom:25%;" />
+
 
 2-5
 
@@ -262,7 +262,7 @@ WHERE
     );
 ~~~
 
-<img src="/images/junior_first/Database/%E6%95%B8%E6%93%9A%E5%BA%AB%E5%AF%A6%E9%A9%97%E4%BA%8C%E3%80%81%E4%B8%89/images/2-5.png" alt="2-5" style="zoom:25%;" />
+
 
 2-6
 
@@ -282,7 +282,7 @@ WHERE
     );
 ~~~
 
-<img src="/images/junior_first/Database/%E6%95%B8%E6%93%9A%E5%BA%AB%E5%AF%A6%E9%A9%97%E4%BA%8C%E3%80%81%E4%B8%89/images/2-6.png" alt="2-6" style="zoom:25%;" />
+
 
 2-7
 
@@ -302,7 +302,7 @@ WHERE
     );
 ~~~
 
-<img src="/images/junior_first/Database/%E6%95%B8%E6%93%9A%E5%BA%AB%E5%AF%A6%E9%A9%97%E4%BA%8C%E3%80%81%E4%B8%89/images/2-7.png" alt="2-7" style="zoom:25%;" />
+
 
 2-8
 
@@ -322,7 +322,7 @@ WHERE
       );
 ~~~
 
-<img src="/images/junior_first/Database/%E6%95%B8%E6%93%9A%E5%BA%AB%E5%AF%A6%E9%A9%97%E4%BA%8C%E3%80%81%E4%B8%89/images/2-8.png" alt="2-8" style="zoom:25%;" />
+
 
 2-9
 
@@ -342,7 +342,7 @@ GROUP BY
     C.name
 ~~~
 
-<img src="/images/junior_first/Database/%E6%95%B8%E6%93%9A%E5%BA%AB%E5%AF%A6%E9%A9%97%E4%BA%8C%E3%80%81%E4%B8%89/images/2-9.png" alt="2-9" style="zoom:25%;" />
+
 
 
 
@@ -357,7 +357,7 @@ WHERE
     product_id IN (10, 20);
 ~~~
 
-<img src="/images/junior_first/Database/%E6%95%B8%E6%93%9A%E5%BA%AB%E5%AF%A6%E9%A9%97%E4%BA%8C%E3%80%81%E4%B8%89/images/3-2.png" alt="3-2" style="zoom:25%;" />
+
 
 3-2
 
@@ -380,7 +380,7 @@ WHERE T2.order_id IN (
 )；
 ~~~
 
-<img src="/images/junior_first/Database/%E6%95%B8%E6%93%9A%E5%BA%AB%E5%AF%A6%E9%A9%97%E4%BA%8C%E3%80%81%E4%B8%89/images/%E5%BD%B1%E5%83%8F11-2-25%2011.38.png" alt="3-2" style="zoom:25%;" />
+
 
 3-3
 
@@ -408,7 +408,7 @@ WHERE T2.order_id IN (
 )；
 ~~~
 
-<img src="/images/junior_first/Database/%E6%95%B8%E6%93%9A%E5%BA%AB%E5%AF%A6%E9%A9%97%E4%BA%8C%E3%80%81%E4%B8%89/images/%E5%BD%B1%E5%83%8F11-2-25%2011.40.png" alt="3-3" style="zoom:25%;" />
+
 
 
 
