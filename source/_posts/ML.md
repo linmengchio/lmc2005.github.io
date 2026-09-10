@@ -3,6 +3,7 @@ title: Machine Learning
 date: 2025-12-31 08:00:00
 categories:
   - junior_first
+  - ML
 description: including the basic concept of ML, DL, RL. 
 ---
 

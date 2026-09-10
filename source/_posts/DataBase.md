@@ -3,6 +3,7 @@ title: DataBase System Theory
 date: 2025-12-29 08:00:00
 categories:
   - junior_first
+  - Database
 description: about DataBase system design 
 ---
 

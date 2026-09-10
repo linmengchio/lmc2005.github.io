@@ -3,6 +3,7 @@ title: Big data final summary
 date: 2026-01-07 10:00:00
 categories:
   - junior_first
+  - Big_Data
 description: including many knowledage about big data foundation
 ---
 
